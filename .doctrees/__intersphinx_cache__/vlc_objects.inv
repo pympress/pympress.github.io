@@ -1,0 +1,266 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" />
+  <meta name="readthedocs-addons-api-version" content="1"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API documentation &mdash; python-vlc 3.0.21203 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=fd3f3429" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=f28877ca"></script>
+      <script src="_static/doctools.js?v=9a2dae69"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <script src="_static/js/versions.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="vlc.Instance" href="api/vlc/Instance.html" />
+    <link rel="prev" title="Welcome to python-vlc’s documentation!" href="index.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="python-vlc" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/api.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            python-vlc
+          </a>
+              <div class="switch-menus">
+                <div class="version-switch"></div>
+                <div class="language-switch"></div>
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Documentation</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="index.html">Home</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">API documentation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#essential-api-classes">Essential API classes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#full-api">Full API</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="api/vlc/Instance.html">vlc.Instance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="api/vlc/MediaPlayer.html">vlc.MediaPlayer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="fullapi.html">Full API documentation</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">python-vlc</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">API documentation</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/api.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="api-documentation">
+<h1>API documentation<a class="headerlink" href="#api-documentation" title="Link to this heading"></a></h1>
+<section id="essential-api-classes">
+<h2>Essential API classes<a class="headerlink" href="#essential-api-classes" title="Link to this heading"></a></h2>
+<p>The main starting point for the python API of python-vlc are the
+<a class="reference internal" href="api/vlc/MediaPlayer.html"><span class="doc">vlc.MediaPlayer</span></a> class and the <a class="reference internal" href="api/vlc/Instance.html"><span class="doc">vlc.Instance</span></a> class.</p>
+</section>
+<section id="full-api">
+<h2>Full API<a class="headerlink" href="#full-api" title="Link to this heading"></a></h2>
+<p>Consult <a class="reference internal" href="fullapi.html"><span class="doc">Full API documentation</span></a> for the full API documentation.</p>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">API Documentation</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="api/vlc/Instance.html">vlc.Instance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api/vlc/MediaPlayer.html">vlc.MediaPlayer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="fullapi.html">Full API documentation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioCleanupCb.html">vlc.AudioCleanupCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioDrainCb.html">vlc.AudioDrainCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioEqualizer.html">vlc.AudioEqualizer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioFlushCb.html">vlc.AudioFlushCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioOutput.html">vlc.AudioOutput</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioOutputChannel.html">vlc.AudioOutputChannel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioOutputDevice.html">vlc.AudioOutputDevice</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioOutputDeviceTypes.html">vlc.AudioOutputDeviceTypes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioPauseCb.html">vlc.AudioPauseCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioPlayCb.html">vlc.AudioPlayCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioResumeCb.html">vlc.AudioResumeCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioSetVolumeCb.html">vlc.AudioSetVolumeCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioSetupCb.html">vlc.AudioSetupCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/AudioTrack.html">vlc.AudioTrack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Callback.html">vlc.Callback</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/CallbackDecorators.html">vlc.CallbackDecorators</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/ChapterDescription.html">vlc.ChapterDescription</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/DialogCbs.html">vlc.DialogCbs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/DialogQuestionType.html">vlc.DialogQuestionType</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.html">vlc.Event</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.html">vlc.Event.U</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaDurationChanged.html">vlc.Event.U.MediaDurationChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaFreed.html">vlc.Event.U.MediaFreed</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaListItemAdded.html">vlc.Event.U.MediaListItemAdded</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaListItemDeleted.html">vlc.Event.U.MediaListItemDeleted</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaListPlayerNextItemSet.html">vlc.Event.U.MediaListPlayerNextItemSet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaListWillAddItem.html">vlc.Event.U.MediaListWillAddItem</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaListWillDeleteItem.html">vlc.Event.U.MediaListWillDeleteItem</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaMetaChanged.html">vlc.Event.U.MediaMetaChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaParsedChanged.html">vlc.Event.U.MediaParsedChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerAudioDevice.html">vlc.Event.U.MediaPlayerAudioDevice</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerAudioVolume.html">vlc.Event.U.MediaPlayerAudioVolume</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerBuffering.html">vlc.Event.U.MediaPlayerBuffering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerChapterChanged.html">vlc.Event.U.MediaPlayerChapterChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerEsChanged.html">vlc.Event.U.MediaPlayerEsChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerLengthChanged.html">vlc.Event.U.MediaPlayerLengthChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerMediaChanged.html">vlc.Event.U.MediaPlayerMediaChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerPausableChanged.html">vlc.Event.U.MediaPlayerPausableChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerPositionChanged.html">vlc.Event.U.MediaPlayerPositionChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerScrambledChanged.html">vlc.Event.U.MediaPlayerScrambledChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerSeekableChanged.html">vlc.Event.U.MediaPlayerSeekableChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerSnapshotTaken.html">vlc.Event.U.MediaPlayerSnapshotTaken</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerTimeChanged.html">vlc.Event.U.MediaPlayerTimeChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerTitleChanged.html">vlc.Event.U.MediaPlayerTitleChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaPlayerVout.html">vlc.Event.U.MediaPlayerVout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaStateChanged.html">vlc.Event.U.MediaStateChanged</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaSubitemAdded.html">vlc.Event.U.MediaSubitemAdded</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.MediaSubitemtreeAdded.html">vlc.Event.U.MediaSubitemtreeAdded</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.RendererDiscovererItemAdded.html">vlc.Event.U.RendererDiscovererItemAdded</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.RendererDiscovererItemDeleted.html">vlc.Event.U.RendererDiscovererItemDeleted</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Event.U.VlmMediaEvent.html">vlc.Event.U.VlmMediaEvent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/EventManager.html">vlc.EventManager</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/EventType.html">vlc.EventType</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/EventUnion.html">vlc.EventUnion</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/FILE.html">vlc.FILE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Instance.html">vlc.Instance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/ListPOINTER.html">vlc.ListPOINTER</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Log.html">vlc.Log</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/LogCb.html">vlc.LogCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/LogIterator.html">vlc.LogIterator</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/LogLevel.html">vlc.LogLevel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/LogMessage.html">vlc.LogMessage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Media.html">vlc.Media</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaCloseCb.html">vlc.MediaCloseCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaDiscoverer.html">vlc.MediaDiscoverer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaDiscovererCategory.html">vlc.MediaDiscovererCategory</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaDiscovererDescription.html">vlc.MediaDiscovererDescription</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaLibrary.html">vlc.MediaLibrary</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaList.html">vlc.MediaList</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaListPlayer.html">vlc.MediaListPlayer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaOpenCb.html">vlc.MediaOpenCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaParseFlag.html">vlc.MediaParseFlag</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaParsedStatus.html">vlc.MediaParsedStatus</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaPlayer.html">vlc.MediaPlayer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaPlayerRole.html">vlc.MediaPlayerRole</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaReadCb.html">vlc.MediaReadCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaSeekCb.html">vlc.MediaSeekCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaSlave.html">vlc.MediaSlave</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaSlaveType.html">vlc.MediaSlaveType</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaStats.html">vlc.MediaStats</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaThumbnailRequest.html">vlc.MediaThumbnailRequest</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaTrack.html">vlc.MediaTrack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaTrackInfo.html">vlc.MediaTrackInfo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaTrackInfo.U.html">vlc.MediaTrackInfo.U</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaTrackInfo.U.Audio.html">vlc.MediaTrackInfo.U.Audio</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaTrackInfo.U.Video.html">vlc.MediaTrackInfo.U.Video</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/MediaType.html">vlc.MediaType</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Meta.html">vlc.Meta</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/ModuleDescription.html">vlc.ModuleDescription</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/NavigateMode.html">vlc.NavigateMode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/PlaybackMode.html">vlc.PlaybackMode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Position.html">vlc.Position</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/RdDescription.html">vlc.RdDescription</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/Renderer.html">vlc.Renderer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/RendererDiscoverer.html">vlc.RendererDiscoverer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/State.html">vlc.State</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/SubtitleTrack.html">vlc.SubtitleTrack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/TeletextKey.html">vlc.TeletextKey</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/TitleDescription.html">vlc.TitleDescription</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/TrackDescription.html">vlc.TrackDescription</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/TrackType.html">vlc.TrackType</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VLCException.html">vlc.VLCException</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoAdjustOption.html">vlc.VideoAdjustOption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoCleanupCb.html">vlc.VideoCleanupCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoDisplayCb.html">vlc.VideoDisplayCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoFormatCb.html">vlc.VideoFormatCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoLockCb.html">vlc.VideoLockCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoLogoOption.html">vlc.VideoLogoOption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoMarqueeOption.html">vlc.VideoMarqueeOption</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoOrient.html">vlc.VideoOrient</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoProjection.html">vlc.VideoProjection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoTrack.html">vlc.VideoTrack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoUnlockCb.html">vlc.VideoUnlockCb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/VideoViewpoint.html">vlc.VideoViewpoint</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/_Cstruct.html">vlc._Cstruct</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/_Ctype.html">vlc._Ctype</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/_Enum.html">vlc._Enum</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/index.html">vlc</a><ul>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="api/vlc/memoize_parameterless.html">vlc.memoize_parameterless</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Welcome to python-vlc’s documentation!" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="api/vlc/Instance.html" class="btn btn-neutral float-right" title="vlc.Instance" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2024, Olivier Aubert.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

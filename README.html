@@ -103,7 +103,7 @@
            <div itemprop="articleBody">
              
   <section id="what-is-pympress">
-<h1><img alt="Pympress logo" src="https://raw.githubusercontent.com/Cimbali/pympress/master/pympress/share/pixmaps/pympress-32.png" /> What is Pympress?<a class="headerlink" href="#what-is-pympress" title="Link to this heading"></a></h1>
+<span id="-what-is-pympress"></span><h1><img alt="Pympress logo" src="https://raw.githubusercontent.com/Cimbali/pympress/master/pympress/share/pixmaps/pympress-32.png" /> What is Pympress?<a class="headerlink" href="#what-is-pympress" title="Link to this heading"></a></h1>
 <p>Pympress is a PDF presentation tool designed for dual-screen setups such as presentations and public talks.
 Highly configurable, fully-featured, and portable</p>
 <p>It comes with many great features (<a class="reference internal" href="#functionalities">more below</a>):</p>
@@ -118,7 +118,7 @@ Highly configurable, fully-featured, and portable</p>
 <img alt="A screenshot with Pympress’ 2 screens" src="https://pympress.github.io/resources/pympress-screenshot.png" /></p>
 </section>
 <section id="installing">
-<h1>Installing <a class="reference external" href="https://github.com/Cimbali/pympress/releases/latest"><img alt="github version badge" src="https://img.shields.io/github/v/release/Cimbali/pympress?label=Latest%20GitHub%20release&amp;logo=github" /></a><a class="headerlink" href="#installing" title="Link to this heading"></a></h1>
+<span id="installing-"></span><h1>Installing <a class="reference external" href="https://github.com/Cimbali/pympress/releases/latest"><img alt="github version badge" src="https://img.shields.io/github/v/release/Cimbali/pympress?label=Latest%20GitHub%20release&amp;logo=github" /></a><a class="headerlink" href="#installing" title="Link to this heading"></a></h1>
 <ul>
 <li><p>Ubuntu <img alt="ubuntu logo" src="https://pympress.github.io/os-icons/ubuntu.png" /> 20.04 focal or newer, Debian <img alt="debian logo" src="https://pympress.github.io/os-icons/debian.png" /> 11 Bullseye or newer
 <a class="reference external" href="https://packages.ubuntu.com/focal/pympress"><img alt="ubuntu version badge" src="https://img.shields.io/ubuntu/v/pympress?logo=ubuntu" /></a> <a class="reference external" href="https://packages.debian.org/testing/pympress"><img alt="debian version badge" src="https://img.shields.io/debian/v/pympress/testing?logo=debian" /></a> (maintained by <a class="reference external" href="https://github.com/mans0954">&#64;mans0954</a>)</p>
@@ -177,7 +177,7 @@ Those libraries really should already be installed on your system.</p></li>
 </details>
 </li>
 <li><p>Other systems, directly from PyPI <img alt="pypi version badge" src="https://img.shields.io/pypi/v/pympress?logo=pypi&amp;logoColor=yellow" /> − requires <a class="reference internal" href="#dependencies">python, gtk+3, poppler, and their python bindings</a>:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">pipx</span> <span class="n">install</span> <span class="o">--</span><span class="n">system</span><span class="o">-</span><span class="n">site</span><span class="o">-</span><span class="n">packages</span> <span class="s2">&quot;pympress&quot;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">pipx</span> <span class="n">install</span> <span class="o">--</span><span class="n">system</span><span class="o">-</span><span class="n">site</span><span class="o">-</span><span class="n">packages</span> <span class="s2">"pympress"</span>
 </pre></div>
 </div>
 <details><summary>Troubleshooting</summary>
@@ -219,8 +219,8 @@ as desktop applications are intended to be installed through system packages (rp
 You can work around this in 2 ways:</p>
 <ol class="arabic">
 <li><p>Manually (note that links/copied files will need to be removed):</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>cp<span class="w"> </span><span class="s2">&quot;`pipx environment -V PIPX_LOCAL_VENVS`/pympress/share/applications/io.github.pympress.desktop&quot;</span><span class="w"> </span>~/.share/applications/
-ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">&quot;`pipx environment -V PIPX_LOCAL_VENVS`/pympress/share/pixmaps/pympress.png&quot;</span><span class="w"> </span>~/.share/pixmaps/
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>cp<span class="w"> </span><span class="s2">"`pipx environment -V PIPX_LOCAL_VENVS`/pympress/share/applications/io.github.pympress.desktop"</span><span class="w"> </span>~/.share/applications/
+ln<span class="w"> </span>-s<span class="w"> </span><span class="s2">"`pipx environment -V PIPX_LOCAL_VENVS`/pympress/share/pixmaps/pympress.png"</span><span class="w"> </span>~/.share/pixmaps/
 </pre></div>
 </div>
 </li>
@@ -464,6 +464,7 @@ Kristýna,
 lazycat,
 Leonardo Biason,
 Leonvincenterd,
+Liulso Cerutti,
 LogCreative,
 Lorenzo. pacchiardi,
 Luis Sibaja,
